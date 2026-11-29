@@ -49,7 +49,7 @@
                 "open_issues": 247,
                 "owner": "RosettaCommons",
                 "repo": "RFdiffusion",
-                "stars": 3151,
+                "stars": 3153,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:51.648Z"
@@ -70,7 +70,7 @@
                 "open_issues": 64,
                 "owner": "openmm",
                 "repo": "pdbfixer",
-                "stars": 691,
+                "stars": 692,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:51.648Z"
@@ -310,7 +310,7 @@
             "open_issues": 134,
             "owner": "gcorso",
             "repo": "DiffDock",
-            "stars": 1614,
+            "stars": 1615,
             "topics": [
               "binding",
               "computational-biology",
@@ -724,10 +724,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-08-20T19:01:34Z",
-                "open_issues": 1301,
+                "open_issues": 1303,
                 "owner": "deepchem",
                 "repo": "deepchem",
-                "stars": 7166,
+                "stars": 7168,
                 "topics": [
                   "biology",
                   "deep-learning",
@@ -906,10 +906,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-05-29T08:20:25Z",
-                "open_issues": 152,
+                "open_issues": 150,
                 "owner": "jwohlwend",
                 "repo": "boltz",
-                "stars": 4347,
+                "stars": 4350,
                 "topics": [
                   "binding-prediction",
                   "drug-discovery",
@@ -934,7 +934,7 @@
                 "open_issues": 82,
                 "owner": "Biohub",
                 "repo": "esm",
-                "stars": 3035,
+                "stars": 3036,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:51.648Z"
@@ -955,7 +955,7 @@
                 "open_issues": 101,
                 "owner": "chaidiscovery",
                 "repo": "chai-lab",
-                "stars": 2019,
+                "stars": 2020,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:51.648Z"
@@ -1440,10 +1440,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-08-20T19:01:34Z",
-                "open_issues": 1301,
+                "open_issues": 1303,
                 "owner": "deepchem",
                 "repo": "deepchem",
-                "stars": 7166,
+                "stars": 7168,
                 "topics": [
                   "biology",
                   "deep-learning",
@@ -1471,7 +1471,7 @@
                 "open_issues": 0,
                 "owner": "PatWalters",
                 "repo": "practical_cheminformatics_tutorials",
-                "stars": 1349,
+                "stars": 1350,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:51.648Z"
@@ -1555,7 +1555,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:10:53.481Z",
+    "last_updated": "2026-11-29T17:09:25.271Z",
     "original_repository_info": {
       "archived": false,
       "description": "A meticulously curated resource list focused on computational methods for drug discovery.",
@@ -1563,11 +1563,11 @@
       "id": 743983436,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-11-24T18:55:58Z",
+      "last_commit": "2026-11-29T10:05:21Z",
       "open_issues": 5,
       "owner": "yboulaamane",
       "repo": "awesome-drug-discovery",
-      "stars": 161,
+      "stars": 162,
       "topics": [
         "awesome",
         "awesome-list",
@@ -1575,7 +1575,7 @@
         "molecular-modeling"
       ]
     },
-    "original_repository_sha": "9b5c12424501301dafc424851519f438e919b7f2",
+    "original_repository_sha": "b74d263ccdfc254149b49b07cf3d8bc2b877e64a",
     "enhanced_repository": "enhansome/enhansome-drug-discovery",
     "enhanced_repository_description": null,
     "title": "Awesome Drug Discovery with stars"
