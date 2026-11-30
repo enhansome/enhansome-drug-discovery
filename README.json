@@ -49,7 +49,7 @@
                 "open_issues": 247,
                 "owner": "RosettaCommons",
                 "repo": "RFdiffusion",
-                "stars": 3153,
+                "stars": 3154,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:51.648Z"
@@ -70,7 +70,7 @@
                 "open_issues": 64,
                 "owner": "openmm",
                 "repo": "pdbfixer",
-                "stars": 692,
+                "stars": 693,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:51.648Z"
@@ -340,7 +340,7 @@
             "open_issues": 27,
             "owner": "gnina",
             "repo": "gnina",
-            "stars": 1036,
+            "stars": 1037,
             "topics": [
               "cheminformatics",
               "computational-chemistry",
@@ -391,8 +391,8 @@
             "id": 310835794,
             "language": "Python",
             "license": "LGPL-2.1",
-            "last_commit": "2026-11-24T21:59:34Z",
-            "open_issues": 58,
+            "last_commit": "2026-11-30T20:56:58Z",
+            "open_issues": 60,
             "owner": "forlilab",
             "repo": "Meeko",
             "stars": 396,
@@ -491,7 +491,7 @@
             "id": 407040831,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-11T23:24:52Z",
+            "last_commit": "2026-11-30T21:05:42Z",
             "open_issues": 7,
             "owner": "forlilab",
             "repo": "molscrub",
@@ -581,8 +581,8 @@
             "id": 1162804881,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T09:33:24Z",
-            "open_issues": 9,
+            "last_commit": "2026-11-30T16:23:48Z",
+            "open_issues": 16,
             "owner": "aligfellow",
             "repo": "xyzrender",
             "stars": 627,
@@ -689,7 +689,7 @@
                 "id": 1234487939,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-10-05T11:06:09Z",
+                "last_commit": "2026-11-30T20:50:22Z",
                 "open_issues": 0,
                 "owner": "k-georgiou",
                 "repo": "pharmacon",
@@ -727,7 +727,7 @@
                 "open_issues": 1303,
                 "owner": "deepchem",
                 "repo": "deepchem",
-                "stars": 7168,
+                "stars": 7172,
                 "topics": [
                   "biology",
                   "deep-learning",
@@ -755,7 +755,7 @@
                 "open_issues": 28,
                 "owner": "chemprop",
                 "repo": "chemprop",
-                "stars": 2538,
+                "stars": 2539,
                 "topics": [
                   "chemistry",
                   "drug-discovery",
@@ -906,10 +906,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-05-29T08:20:25Z",
-                "open_issues": 150,
+                "open_issues": 151,
                 "owner": "jwohlwend",
                 "repo": "boltz",
-                "stars": 4350,
+                "stars": 4354,
                 "topics": [
                   "binding-prediction",
                   "drug-discovery",
@@ -934,7 +934,7 @@
                 "open_issues": 82,
                 "owner": "Biohub",
                 "repo": "esm",
-                "stars": 3036,
+                "stars": 3037,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:51.648Z"
@@ -955,7 +955,7 @@
                 "open_issues": 101,
                 "owner": "chaidiscovery",
                 "repo": "chai-lab",
-                "stars": 2020,
+                "stars": 2021,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:51.648Z"
@@ -976,7 +976,7 @@
                 "open_issues": 113,
                 "owner": "deepmodeling",
                 "repo": "Uni-Mol",
-                "stars": 1183,
+                "stars": 1185,
                 "topics": [
                   "deep-learning",
                   "molecular-modeling",
@@ -1443,7 +1443,7 @@
                 "open_issues": 1303,
                 "owner": "deepchem",
                 "repo": "deepchem",
-                "stars": 7168,
+                "stars": 7172,
                 "topics": [
                   "biology",
                   "deep-learning",
@@ -1555,7 +1555,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:09:25.271Z",
+    "last_updated": "2026-11-30T21:39:54.905Z",
     "original_repository_info": {
       "archived": false,
       "description": "A meticulously curated resource list focused on computational methods for drug discovery.",
@@ -1564,7 +1564,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-29T10:05:21Z",
-      "open_issues": 5,
+      "open_issues": 6,
       "owner": "yboulaamane",
       "repo": "awesome-drug-discovery",
       "stars": 162,
